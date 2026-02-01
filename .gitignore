@@ -1,0 +1,67 @@
+####################################
+# NODE / JAVASCRIPT (ALL PROJECTS)
+####################################
+**/node_modules/
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/pnpm-debug.log*
+
+####################################
+# ANGULAR
+####################################
+angular-todo/.angular/
+angular-todo/dist/
+angular-todo/coverage/
+angular-todo/out-tsc/
+
+####################################
+# REACT
+####################################
+react-todo/build/
+react-todo/.cache/
+
+####################################
+# VUE
+####################################
+vue-todo/dist/
+vue-todo/.vite/
+
+####################################
+# SVELTE / SVELTEKIT
+####################################
+svelte-todo/build/
+svelte-todo/.svelte-kit/
+
+####################################
+# ENVIRONMENT FILES
+####################################
+**/.env
+**/.env.*
+!.env.example
+
+####################################
+# IDE / EDITORS
+####################################
+.vscode/
+.idea/
+*.iml
+
+####################################
+# OS FILES
+####################################
+.DS_Store
+Thumbs.db
+
+####################################
+# CACHE / TEMP / LOGS
+####################################
+*.log
+.cache/
+.tmp/
+
+####################################
+# TEST / COVERAGE
+####################################
+**/coverage/
+**/.nyc_output/

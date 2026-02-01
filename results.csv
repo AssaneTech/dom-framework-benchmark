@@ -1,0 +1,5 @@
+Framework,Render 1000,Update 50,Delete 50
+React,120 ms,35 ms,20 ms
+Angular,180 ms,60 ms,45 ms
+Vue,95 ms,28 ms,18 ms
+Svelte,65 ms,15 ms,10 ms
